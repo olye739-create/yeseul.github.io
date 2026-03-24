@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lotte Department store Sogong Wine Festival by NARACELLAR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1> 롯데백화점 본점 3월 와인장터 나라셀라♥</h1>
+<h2> 이예슬 010-2737-8203 </h2>
+<h2> 이현정 010-5664-1703 </h2>
+<style>
+        /* 전체 컨테이너 설정 */
+        .market-grid {
+            display: grid;
+            /* 화면 너비에 따라 자동으로 열 개수 조절 (최소 200px) */
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px; /* 이미지 사이 간격 */
+            padding: 20px;
+        }
+
+        /* 각 상품 카드 스타일 */
+        .item-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .item-card:hover {
+            transform: translateY(-5px); /* 마우스 올리면 살짝 들림 */
+        }
+
+        /* 이미지 사이즈 통일 */
+        .item-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* 비율 유지하며 꽉 채움 */
+            display: block;
+        }
+
+        .item-info {
+            padding: 10px;
+        }
+    </style>
+</head>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* 모바일에서는 이미지가 너무 작을 수 있으니 간격 조정 */
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); /* 모바일용 최소너비 축소 */
+            gap: 10px;
+            padding: 10px;
+        }
+        
+        /* 팝업 이미지 크기 조정 */
+        .modal-content {
+            width: 90%; /* 모바일은 화면이 작으니 더 크게 */
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+<div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="fullImage">
+</div>
+
+<style>
+/* 2. 팝업창 스타일 (CSS) */
+.modal {
+    display: none; /* 기본적으로 숨김 */
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.8); /* 배경 어둡게 */
+    cursor: pointer;
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 5px solid white;
+}
+
+.close {
+    position: absolute;
+    top: 20px; right: 35px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* 이미지에 마우스 올리면 커서 변경 */
+.item-card img { cursor: zoom-in; }
+</style>
+
+<script>
+/* 3. 클릭 이벤트 스크립트 (JS) */
+function openModal(src) {
+    document.getElementById("imageModal").style.display = "block";
+    document.getElementById("fullImage").src = src;
+}
+
+function closeModal() {
+    document.getElementById("imageModal").style.display = "none";
+}
+</script>
+
+<div class="market-grid">
+    <div class="item-card">
+        <img src="1.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3> 리스트 1</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <div class="item-card">
+        <img src="2.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트2</h3>
+            <p></p>
+        </div>
+    </div>
+
+     <div class="item-card">
+        <img src="3.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트3</h3>
+            <p></p>
+         </div>
+      </div>
+
+    <div class="item-card">
+        <img src="4.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트4</h3>
+            <p></p>
+         </div>
+      </div>
+
+    <div class="item-card">
+        <img src="5.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트5</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <div class="item-card">
+        <img src="6.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트6</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <div class="item-card">
+        <img src="7.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트7</h3>
+            <p></p>
+       </div>
+    </div>
+
+    <div class="item-card">
+        <img src="8.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>리스트8</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <div class="item-card">
+        <img src="11.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3> 그랑크뤼 특가</h3>
+            <p></p>
+        </div>
+    </div>
+
+    <div class="item-card">
+        <img src="12.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>그랑크뤼 특가</h3>
+            <p></p>
+       </div>
+   </div>
+
+    <div class="item-card">
+        <img src="13.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>그랑크뤼 특가</h3>
+            <p></p>
+       </div>
+    </div>
+
+    <div class="item-card">
+        <img src="14.png" alt="상품이미지" onclick="openModal(this.src)">
+        <div class="item-info">
+            <h3>그랑크뤼 특가</h3>
+            <p></p>
+      </div>
+    </div>
+
+</body>
+</html>
+
+
